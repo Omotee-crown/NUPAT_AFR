@@ -1,0 +1,581 @@
+/* .container-fluid{
+
+} */
+.tooltip-inner{
+    background-color: #02457F;
+    background: linear-gradient(90deg, rgb(7,140,180), rgb(19,30,71));
+}
+.summer-pix{
+    transition: visibility 5s linear;
+    height: 100%;
+    
+}
+.overall-container{
+    background-color: rgb(246,246,246);
+}
+.Building-innovation{
+    font-size: 95px;
+    font-weight: 800;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* position: absolute;  */
+    line-height: normal;
+    text-align: center;
+    margin-top: 0rem;
+    padding-bottom: 1rem;
+}
+
+.Building-innovation-div{
+    /* border: 2px solid blue; */
+    width: 98%;
+    padding-top: 148px;
+    padding-bottom: 1rem;
+}
+
+/* .navbar-div-nupat{   */
+    /* border: 5px black; */
+    /* background-color: black; */
+/* }/ */
+.bg{
+    background-image: url('../images/HomeDisplayIndex.jpg');
+    /* border: 2px solid red; */
+    background-position: center cover;
+    background-repeat: no-repeat;
+    background: size 145px;;
+    width: 100%;
+    height: 160vh;  
+    margin-top: 1rem; 
+    position: relative;
+    background-color: transparent;
+} 
+
+.bg-summer-camp{
+    background-color: rgb(63, 65, 68);
+    z-index: 99;
+}
+
+.nupat-summer-code-camp{
+    margin-top: -20%;
+    text-align: center;
+    color: white;
+    margin-bottom: 15%;
+}
+
+.bg-learn-more{
+    position: relative;
+}
+
+.image-bridge{
+    mix-blend-mode: overlay;
+    height: 35rem;
+} 
+
+.ul-container{
+    width: 80%;
+}
+/*
+.textColour:hover, .textColour1:hover{
+color: aqua;
+}
+
+.textColour1, .textColour{
+    color: aqua;
+}
+
+.join-our-community{
+    color: white;
+    margin-top: 0rem;
+    text-align: center;
+    font-size: larger;
+    width: 42rem;
+    text-wrap: break-word;
+    /* margin-left: 10rem; */
+    /* position: absolute; */
+/* } */
+
+.join-our-community-div{
+    /* border: 2px solid black; */
+    width: 43rem;
+    padding-top: -5%;
+    margin-left: 17rem;
+}
+
+.textColour{
+    color: white;
+}
+
+.building-2{
+    cursor: pointer;
+    /* width: 2rem; */
+    
+}
+.building-1{
+    display: none;
+}
+
+.nupat-logo{
+    width: 20%;
+    /* border: 2px solid black; */
+    padding: 10px;
+}
+
+/* .nav-hover:hover{
+    color: aqua;  
+} */
+
+.nav-hover a:hover, .nav-hover button:hover{
+    color:aqua;
+}
+
+.nav-hover a, .nav-hover button{
+    color: white;
+}
+.nav-hover.active{
+    color: rgba(0, 255, 255);
+}
+
+.active{
+    color: rgba(0, 255, 255);
+}
+
+.dropdownColor li a:hover {
+background-color:rgba(0, 255, 255);
+}
+
+/* .learn-more a:hover {
+    background-color: gray;
+} */
+
+.learn-more a, .learn-more button{
+    background-color: white;
+}
+
+.nav-bar-d-flex{
+    width: 100%;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 4%;
+    list-style-type: none;
+    
+}
+
+.nupat-logo-Nupat-Initiatiaves{ 
+    /* border: 2px solid red; */
+    width: 100%;
+    
+    display: flex;
+    flex-direction: row;
+    /* align-items: normal; */
+    /* background-color: rgb(30,82,117); */
+    position: fixed;
+    /* width: 100%; */
+    top: 0;
+    z-index: 99;
+    height: 100px ;
+    /* bottom: 0;  */
+    background-color: transparent;
+    /* background: rgb(69,74,81), rgb(6,14,32); */
+    background: rgb(0, 22, 25);
+}
+
+.the-buttons{
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: row;
+    width: 28rem;
+    justify-content: space-between;
+    padding-top: 8%;
+    margin-left: 31%;
+
+}
+
+.get-started{
+    /* border: 1px solid black; */
+    height: 5rem;
+    width: 13rem;
+    background-color: rgb(255, 173, 0);
+    text-align: center;
+    padding: 6%;
+    color: black;
+    font-size: large;
+} 
+
+.learn-more-div{
+    height: 5rem;
+    width: 13rem;
+    background-color: white;
+    text-align: center;
+    padding: 6%;
+    color: black;
+    font-size: large;
+}
+
+.learn-more-div a:hover{
+    background-color: navy;
+    color: white;
+    width: 13rem;
+}
+
+
+
+.learn-more{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    text-align: center;
+    padding: 6%;
+    color: black;
+    font-size: large;
+}
+
+/* .learn-more:hover{
+    color: white;
+    background-color: gray;
+    background: gray;
+} */
+
+.our-team-products{
+    width: 100%;
+    height: 100%;
+    animation-name: example;
+    animation-duration: 3s; 
+}
+
+.our-team-products{
+    /* width: 20px; */
+    height: 100px;
+    /* background: red; */
+    position: relative;
+    animation: 5s infinite;
+}  
+
+.it-helpdesk-pix-div{
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 85vh;
+} 
+
+.it-helpdesk-pix{
+    width: 100%;
+    height: 100%;
+}
+
+.what-we-do-helpdesk{
+    width: 90%;
+    height: 80%;
+    /* border: 2px solid black; */
+    padding-left: 100px;    
+}
+
+.explore-all-services{
+    width: 90%;
+    border: 1px solid grey;
+    text-align: center;
+    height: 43px;
+    margin-top: 3%;
+    justify-content: center;    
+}
+
+.testimonials-div{
+    width: 60%;
+    border-top: 1px solid black;
+    margin: auto;
+    margin-top: 30%;
+    height: 100vh;
+    margin-top: 10%;
+}
+
+.augustine-aguworumba{
+    /* border: 1px solid black; */
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    height: 65px;
+    line-height: 0.75;
+    text-align: center;
+}
+
+.austin-pix-and-name{
+    /* border: 1px solid red; */
+    /* width: 75%; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: auto;
+    padding: 5%;
+} 
+
+.mentorship-img{
+    width: 50px;
+    height: 50px;
+}
+
+.austin-testimonia{
+    /* border: 1px solid black; */
+    width: 100%;
+    margin: auto;
+    text-align: center;
+    padding: 6%;
+    /* border-bottom: 3px solid black; */
+    background-color: rgb(255,255,255);
+}
+
+.Ibrahim-and-joy-video-feedback{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    height: 400px;
+    justify-content: space-around;
+}
+
+.leadership-information{
+    width: 100%;
+    height: 640px;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: auto;
+    margin-bottom: 2rem;
+}
+
+.paul-ibk-info{
+    width: 75%;
+    height: 660px;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    margin:0 auto ;
+}
+
+
+.paulo-olanrewaju{
+    width: 100%;
+    height: 100%;
+}
+
+.paulo-olanrewaju-img-div{
+    /* border: 1px solid forestgreen; */
+    width: 100%;
+    height: 500px;
+}
+.about-us-collaboration{
+    width: 100%;
+    height: 420px;
+    /* border: 2px solid purple; */
+    background: linear-gradient(90deg, rgb(7,140,180), rgb(19,30,71));
+    }
+
+.Encouraging-innovation-about-us{
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 15%;
+    height: 60vh;
+}
+
+.nnamdi-nupat-admin-pix{
+    width: 80%;
+    height: 100%;
+    /* border: 2px solid red; */
+}
+
+.nnamdi-nupat-admin-pix-div{
+    /* border: 1px solid forestgreen; */
+    width: 40%;
+    height: 450px;
+}
+
+.chibuike-nupat-admin-pix-div{
+    /* border: 1px solid forestgreen; */
+    width: 40%;
+    height: 450px;
+    
+}
+
+.ibukun-ogun-imag-div{
+    width: 100%;
+    height: 500px;
+}
+
+.ibukun-ogun-imag{
+    width: 100%;
+    height: 100%;
+}
+.chibuike-nupat-admin-pix{
+    width: 100%;
+    height: 100%;
+    /* border: 2px solid red; */
+}
+
+.home-footer-div{
+    background: linear-gradient(90deg, rgb(7,140,180), rgb(19,30,71));
+    height: 40rem; 
+}
+
+.container-nupat-number{
+    color: white;
+    margin: 2%;
+    padding: 2%;
+}
+
+.our-service-empowering{
+    margin-top: -20%;
+    color: white;
+    text-align: center; 
+    z-index: 10;
+}
+
+.our-service-helpdesk-div{
+    mix-blend-mode: overlay;
+    height: 35rem;
+    /* border: 2px solid red; */
+      
+}
+
+/* .What-we-do-at-nupat{
+    margin-top: 15rem;
+} */
+
+.What-we-do-at-nupat-div{
+    margin-top: 15rem;
+    width: 80%;
+    /* border: 1px solid #000000; */
+    align-items: center;
+    margin-left: 9%;
+    margin-right: 9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* margin-bottom: 5rem; */
+}
+
+.get-in-touch{
+    background-color: rgb(44,113,133);
+    height: 15rem;
+}
+
+.our-serv-form-send-message{
+    width: 100%;
+    background-color: rgb(51,134,149);
+    text-align: center;
+    color: white;
+    height: 3rem;
+}
+
+.the-chat-and-form{
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: auto;
+}
+
+.our-serv-form-send-message:hover{
+    background-color: rgb(44,113,133);
+}
+
+.our-service-helpdesk-mode{
+    background-color: rgb(63, 65, 68);
+    z-index: 99;
+}
+
+.copyright-technologies{
+    color: aqua;
+    margin-left: 15.5rem;
+    margin-top: 6rem;
+}
+
+.footer-Initiatives{
+    color: aqua;
+    /* margin-top: -3%; */
+    margin-bottom: 2rem;
+}
+
+.Nupat-transparent-N-img{
+    width: 100%;
+    height: 100%;
+}
+
+.Nupat-transparent-N-img-div{
+    width: 14rem;
+    height: 16rem;
+    /* border: 2px solid red; */
+}
+
+.facebook-twitter-instag-linkedin{
+    display: flex;
+    flex-direction: row;
+    border: 2px soild black;
+    width: 16rem;
+    height: 5rem;
+    padding: 5%;
+    justify-content: space-around;
+}
+
+.we-are-rising-about-us{
+    color: white;
+    word-wrap: break-word;
+    font-size: 15px;
+    width: 600px;
+    margin: auto;
+    text-align: center;
+    margin-top: -8%;
+}
+
+.nupat-technology-about-us{
+    margin-left: 8%;
+    margin-right: 8%;
+    color: gray;
+}
+
+.innovation-pix{
+    width: 100%;
+    height: 80%;
+}
+
+.innovation-group-pix-div{
+    /* border: 2px solid black; */
+    width: 84%;
+    height: 70%;
+    margin-left: 8%;
+    margin-right: 15%;
+    margin-top: 3%;
+    margin-bottom: 10%;
+}
+
+.our-vision-p{
+    font-style: italic;
+    font-size: large;
+    word-wrap: break-word;
+    width: 420px;
+    color: gray;
+    height: 100%;
+    margin: auto;
+}
+
+.our-mission-p{
+    font-style: italic;
+    font-size: large;
+    word-wrap: break-word;
+    width: 420px;
+    color: gray;
+    word-wrap: break-word;
+    margin: auto;
+    padding-bottom: 3.5%;
+    
+}
+
+
+@keyframes our-team-products{
+    0%   {top: 0px;}
+    25%  {top: 200px;}
+    50%  {top: 100px;}
+    75%  {top: 200px;}
+    100% {top: 0px;}
+  }
